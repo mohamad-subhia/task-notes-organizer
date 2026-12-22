@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Material Design Default Colors -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+
+    <!-- Classic Theme (Purple) -->
+    <color name="classic_primary">#4F46E5</color>
+    <color name="classic_secondary">#6366F1</color>
+    <color name="classic_background">#F4F5FB</color>
+    <color name="classic_card">#FFFFFF</color>
+
+    <!-- Teal Theme -->
+    <color name="teal_primary">#0F766E</color>
+    <color name="teal_secondary">#14B8A6</color>
+    <color name="teal_background">#F0F7F6</color>
+    <color name="teal_card">#FFFFFF</color>
+
+    <!-- Sunset Theme -->
+    <color name="sunset_primary">#E0475B</color>
+    <color name="sunset_secondary">#F97316</color>
+    <color name="sunset_background">#FFF5F5</color>
+    <color name="sunset_card">#FFFFFF</color>
+
+    <!-- Priority Colors -->
+    <color name="priority_normal">#16A34A</color>
+    <color name="priority_important">#D97706</color>
+    <color name="priority_urgent">#DC2626</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#111827</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="text_white">#FFFFFF</color>
+
+    <!-- Status Colors -->
+    <color name="success">#16A34A</color>
+    <color name="warning">#FF9800</color>
+    <color name="error">#F44336</color>
+    <color name="info">#2196F3</color>
+
+    <!-- Common -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="transparent">#00000000</color>
+
+    <!-- Material Design -->
+    <color name="colorPrimary">#4F46E5</color>
+    <color name="colorPrimaryDark">#4338CA</color>
+    <color name="colorAccent">#6366F1</color>
+    <color name="surface_bg">#F6F7F9</color>
+    <color name="hairline">#E6E8EC</color>
+</resources>

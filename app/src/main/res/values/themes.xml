@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base application theme -->
+    <style name="Theme.TaskManager" parent="Theme.MaterialComponents.Light.NoActionBar.Bridge">
+        <!-- Primary brand color -->
+        <item name="colorPrimary">@color/classic_primary</item>
+        <item name="colorPrimaryDark">@color/classic_primary</item>
+        <item name="colorAccent">@color/classic_secondary</item>
+        
+        <!-- Status bar color -->
+        <item name="android:statusBarColor">@color/surface_bg</item>
+        <item name="android:windowLightStatusBar">true</item>
+        
+        <!-- Customize your theme here -->
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+        <item name="android:windowBackground">@color/surface_bg</item>
+        <item name="android:fontFamily">@font/jakarta_regular</item>
+        <item name="homeAsUpIndicator">@drawable/ms_arrow_back_dark</item>
+        <item name="android:windowAnimationStyle">@style/SlideAnimations</item>
+    </style>
+
+    <!-- Classic Theme -->
+    <style name="Theme.TaskManager.Classic" parent="Theme.TaskManager">
+        <item name="colorPrimary">@color/classic_primary</item>
+        <item name="colorPrimaryDark">@color/classic_primary</item>
+        <item name="colorAccent">@color/classic_secondary</item>
+        <item name="android:statusBarColor">@color/classic_primary</item>
+        <item name="android:windowBackground">@color/surface_bg</item>
+    </style>
+
+    <!-- Teal Theme -->
+    <style name="Theme.TaskManager.Teal" parent="Theme.TaskManager">
+        <item name="colorPrimary">@color/teal_primary</item>
+        <item name="colorPrimaryDark">@color/teal_primary</item>
+        <item name="colorAccent">@color/teal_secondary</item>
+        <item name="android:statusBarColor">@color/teal_primary</item>
+        <item name="android:windowBackground">@color/teal_background</item>
+    </style>
+
+    <!-- Sunset Theme -->
+    <style name="Theme.TaskManager.Sunset" parent="Theme.TaskManager">
+        <item name="colorPrimary">@color/sunset_primary</item>
+        <item name="colorPrimaryDark">@color/sunset_primary</item>
+        <item name="colorAccent">@color/sunset_secondary</item>
+        <item name="android:statusBarColor">@color/sunset_primary</item>
+        <item name="android:windowBackground">@color/sunset_background</item>
+    </style>
+
+    <!-- Toolbar Style -->
+    <style name="ToolbarStyle" parent="Widget.AppCompat.Toolbar">
+        <item name="android:background">@color/classic_primary</item>
+        <item name="theme">@style/ThemeOverlay.AppCompat.Dark.ActionBar</item>
+        <item name="popupTheme">@style/ThemeOverlay.AppCompat.Light</item>
+    </style>
+
+    <!-- Button Style -->
+    <style name="ButtonStyle" parent="Widget.AppCompat.Button">
+        <item name="android:background">@color/classic_primary</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:padding">12dp</item>
+    </style>
+
+    <!-- Card Style -->
+    <style name="CardStyle" parent="CardView">
+        <item name="cardCornerRadius">12dp</item>
+        <item name="cardElevation">3dp</item>
+        <item name="contentPadding">16dp</item>
+    </style>
+    <style name="ShapeFab" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">18dp</item>
+    </style>
+    <style name="ToolbarTitle" parent="TextAppearance.Widget.AppCompat.Toolbar.Title">
+        <item name="android:textSize">22sp</item>
+        <item name="android:fontFamily">@font/jakarta_bold</item>
+        <item name="android:textColor">#0F172A</item>
+    </style>
+    <style name="SlideAnimations" parent="@android:style/Animation.Activity">
+        <item name="android:activityOpenEnterAnimation">@anim/slide_in_right</item>
+        <item name="android:activityOpenExitAnimation">@anim/slide_out_left</item>
+        <item name="android:activityCloseEnterAnimation">@anim/slide_in_left</item>
+        <item name="android:activityCloseExitAnimation">@anim/slide_out_right</item>
+    </style>
+</resources>
